@@ -21,7 +21,9 @@ I love Mas and fiddling with HP calculators.
 - https://github.com/Stellarium/stellarium
 	- I also organize stargazings, see [Stargazing in Gent](https://sites.google.com/view/stargazing-in-gent/)
 
+<!--
 https://www.linkedin.com/in/alexanderduytschaever
+-->
 
 <img src="images/dsc_3392.png" title="Air Defence Squadron badge &#10;&#13; 'Oculus non habent, sed vident'"/>
 <img width=100 src="images/AIM-120.png"/ title="I was one of the first &#10;&#13; Belgian AIM-120 &#10;&#13; fighter controllers">
