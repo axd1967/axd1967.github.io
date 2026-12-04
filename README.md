@@ -1,3 +1,5 @@
+ <img align="right" src="images/dsc_3392.png"/>
+
 I'm a 
 
 - former air defence controller
@@ -22,4 +24,3 @@ My pet projects:
 
 https://www.linkedin.com/in/alexanderduytschaever
 
- <img align="right" src="images/dsc_3392.png"/>
