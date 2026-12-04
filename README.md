@@ -1,6 +1,6 @@
 I'm a (ret'd) software engineer, former air defence controller and now driving instructor with passion for astronomy and audio engineering.
 
-I love mas and fiddling with HP calculators
+I love Mas and fiddling with HP calculators.
 
 My pet projects:
 
