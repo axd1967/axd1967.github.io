@@ -1,4 +1,5 @@
-I'm a 
+
+## Career
 
 - former air defence controller
 	- https://ac.nato.int/archive/2020/CRC_Glons
@@ -12,7 +13,7 @@ I'm a
 
 I love Mas and fiddling with HP calculators.
 
-My pet projects:
+## My pet projects
 
 - https://axd1967.github.io/vendor-branching
 	- Vendor branching seems to be a significant shortcoming in many projects
@@ -22,7 +23,7 @@ My pet projects:
 
 https://www.linkedin.com/in/alexanderduytschaever
 
-<img align="right" src="images/dsc_3392.png"/>
-<img align="right" width=100 src="images/AIM-120.png"/>
-<img align="right" src="images/11sqn.jpeg"/>
-<img align="right" src="images/ectl-logo.svg"/>
+<img src="images/dsc_3392.png" title="Air Defence Squadron badge; 'Oculus non habent, sed vident'"/>
+<img width=100 src="images/AIM-120.png"/ title="I was one of the first Belgian AIM-120 fighter controllers">
+<img src="images/11sqn.jpeg" title="Also part of 11 Sqn"/>
+<img src="images/ectl-logo.svg" title="Eurocontrol"/>
